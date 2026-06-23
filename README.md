@@ -25,15 +25,6 @@
 - 🔄 Transitioning into full-stack with **React + Node.js**
 - ☕ Strong backend foundation in **Java**
 
----
-
-## 📊 GitHub Stats
-
-![Priya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyasaini56&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyasaini56&layout=compact&theme=tokyonight)
-
----
 
 ## 📫 Connect With Me
 
